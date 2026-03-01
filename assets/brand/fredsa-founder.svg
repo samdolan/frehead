@@ -1,0 +1,45 @@
+<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Fredsa founder edition mascot">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="86" x2="620" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#D0F4DE"/>
+      <stop offset="1" stop-color="#FFF7E8"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="210" y1="370" x2="502" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E4572E"/>
+      <stop offset="1" stop-color="#CC3D1A"/>
+    </linearGradient>
+    <pattern id="plaid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <rect width="28" height="28" fill="none"/>
+      <rect x="0" y="10" width="28" height="8" fill="#8F1E00" opacity="0.45"/>
+      <rect x="10" y="0" width="8" height="28" fill="#8F1E00" opacity="0.45"/>
+    </pattern>
+  </defs>
+
+  <rect x="72" y="72" width="576" height="576" rx="170" fill="url(#bg)"/>
+
+  <path d="M180 540C200 454 262 398 360 398C458 398 520 454 540 540V604H180V540Z" fill="url(#shirt)"/>
+  <path d="M180 540C200 454 262 398 360 398C458 398 520 454 540 540V604H180V540Z" fill="url(#plaid)"/>
+
+  <circle cx="360" cy="276" r="138" fill="#FFE7C2"/>
+  <path d="M236 250C246 206 280 180 328 180H392C440 180 474 206 484 250" stroke="#8B5E34" stroke-width="20" stroke-linecap="round"/>
+  <ellipse cx="306" cy="274" rx="15" ry="20" fill="#14213D"/>
+  <ellipse cx="414" cy="274" rx="15" ry="20" fill="#14213D"/>
+  <path d="M300 340C316 366 336 380 360 380C384 380 404 366 420 340" stroke="#14213D" stroke-width="13" stroke-linecap="round"/>
+
+  <path d="M274 328C292 354 324 372 360 372C396 372 428 354 446 328C430 364 398 392 360 392C322 392 290 364 274 328Z" fill="#8B5E34"/>
+
+  <path d="M314 420L360 486L406 420" fill="#FFF7E8"/>
+  <path d="M360 486L334 540H386L360 486Z" fill="#5BC0EB"/>
+
+  <circle cx="548" cy="510" r="52" fill="#C47F3C"/>
+  <circle cx="548" cy="510" r="42" fill="#D89A54"/>
+  <circle cx="530" cy="498" r="5" fill="#8F5A2E"/>
+  <circle cx="560" cy="500" r="5" fill="#8F5A2E"/>
+  <circle cx="544" cy="524" r="5" fill="#8F5A2E"/>
+  <circle cx="568" cy="524" r="5" fill="#8F5A2E"/>
+
+  <path d="M130 506L170 432L210 506H186V554H154V506H130Z" fill="#1F3C88"/>
+  <path d="M196 506L236 438L276 506H252V554H220V506H196Z" fill="#1F3C88"/>
+
+  <text x="360" y="618" text-anchor="middle" fill="#14213D" font-size="34" font-weight="800" font-family="Avenir Next, Nunito, Segoe UI, sans-serif">FREDSA EDITION</text>
+</svg>

@@ -12,6 +12,7 @@ Files:
 - `fredhead-lockup.svg`: horizontal logo for landing pages and docs.
 - `fredhead-badge.svg`: circular badge for social posts and challenge cards.
 - `fredhead-mascot.svg`: full mascot illustration for hero sections and onboarding.
+- `fredsa-founder.svg`: founder tribute mascot (friendly lumber-yard energy + ginger snap nod).
 - `brand.css`: shared color variables.
 
 Recommended usage:
@@ -20,6 +21,7 @@ Recommended usage:
 - Website header: `fredhead-lockup.svg`.
 - Challenge winner cards: `fredhead-badge.svg`.
 - Marketing hero or launch post: `fredhead-mascot.svg`.
+- About/story section: `fredsa-founder.svg`.
 
 Color palette:
 

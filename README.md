@@ -26,4 +26,5 @@ Brand files live in `assets/brand/`:
 - `assets/brand/fredhead-lockup.svg`
 - `assets/brand/fredhead-badge.svg`
 - `assets/brand/fredhead-mascot.svg`
+- `assets/brand/fredsa-founder.svg`
 - `assets/brand/brand.css`

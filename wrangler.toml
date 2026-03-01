@@ -1,0 +1,13 @@
+name = "fredhead"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+workers_dev = true
+
+[vars]
+FREDHEAD_VOTE_WEIGHT = "8"
+FREDHEAD_PLATFORM_CUT_PCT = "0.15"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "fredhead"
+database_id = "REPLACE_WITH_D1_DATABASE_ID"

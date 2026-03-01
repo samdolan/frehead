@@ -1,30 +1,67 @@
 # FredHead
 
-Standalone Slack game service for prompt challenges, loot pools, and winner payouts.
+Simple Slack prompt game on Cloudflare Workers + D1.
 
-## Run
+## What It Does
+
+One slash command endpoint with core commands:
+
+- `kickoff` (manager)
+- `submit <prompt>`
+- `vote <submission_id>`
+- `loot <amount>`
+- `finalize` (manager)
+- `winner`
+
+## Tech
+
+- Worker runtime: `src/index.ts`
+- DB schema: `migrations/0001_init.sql`
+- Config: `wrangler.toml`
+
+## Setup
+
+1. Install deps:
 
 ```bash
-uv sync --dev
-uv run uvicorn app.fredhead.main:app --reload --port 8010
+npm install
 ```
 
-## Test
+2. Create D1 DB:
 
 ```bash
-uv run ruff check app/fredhead tests/test_fredhead.py
-uv run pytest -q tests/test_fredhead.py -rs
+npx wrangler d1 create fredhead
 ```
 
-See `docs/fredhead.md` for command details and env vars.
+3. Put returned `database_id` into [`wrangler.toml`](/Users/sdolan/Development/fredhead/wrangler.toml).
 
-## Brand Assets
+4. Apply migration:
 
-Brand files live in `assets/brand/`:
+```bash
+npx wrangler d1 migrations apply fredhead --remote
+```
 
-- `assets/brand/fredhead-mark.svg`
-- `assets/brand/fredhead-lockup.svg`
-- `assets/brand/fredhead-badge.svg`
-- `assets/brand/fredhead-mascot.svg`
-- `assets/brand/fredsa-founder.svg`
-- `assets/brand/brand.css`
+5. Set secrets:
+
+```bash
+npx wrangler secret put SLACK_SIGNING_SECRET
+npx wrangler secret put FREDHEAD_MANAGER_USER_IDS
+```
+
+6. Deploy:
+
+```bash
+npm run deploy
+```
+
+## Slack
+
+Set slash command request URL to:
+
+- `https://<your-worker-domain>/slack/commands`
+
+## Endpoints
+
+- `GET /healthz`
+- `POST /slack/commands`
+- `GET /leaderboard?team_id=<id>&day=YYYY-MM-DD`

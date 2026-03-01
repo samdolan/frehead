@@ -17,3 +17,12 @@ uv run pytest -q tests/test_fredhead.py -rs
 ```
 
 See `docs/fredhead.md` for command details and env vars.
+
+## Brand Assets
+
+Brand files live in `assets/brand/`:
+
+- `assets/brand/fredhead-mark.svg`
+- `assets/brand/fredhead-lockup.svg`
+- `assets/brand/fredhead-badge.svg`
+- `assets/brand/brand.css`

@@ -1,0 +1,25 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FredHead logo mark">
+  <defs>
+    <linearGradient id="bg" x1="64" y1="64" x2="448" y2="448" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B2A4A"/>
+      <stop offset="1" stop-color="#0C4A6E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="132" y1="128" x2="380" y2="392" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#22D3EE"/>
+      <stop offset="1" stop-color="#84CC16"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="56" y="56" width="400" height="400" rx="96" fill="url(#bg)"/>
+  <rect x="104" y="104" width="304" height="304" rx="72" fill="#081727" opacity="0.5"/>
+  <path d="M152 132H360V168H152V132Z" fill="url(#accent)"/>
+
+  <path d="M164 180H206V344H164V180Z" fill="#F8FAFC"/>
+  <path d="M164 180H292V220H164V180Z" fill="#F8FAFC"/>
+  <path d="M164 250H278V290H164V250Z" fill="#F8FAFC"/>
+
+  <path d="M308 180H350V344H308V180Z" fill="#F8FAFC"/>
+  <path d="M226 242H350V282H226V242Z" fill="#F8FAFC"/>
+
+  <circle cx="366" cy="146" r="20" fill="#F59E0B"/>
+</svg>

@@ -2,6 +2,7 @@ name = "fredhead"
 main = "src/index.ts"
 compatibility_date = "2025-01-01"
 workers_dev = true
+account_id = "4fb1dace888d82e5da5c506150180404"
 
 [vars]
 FREDHEAD_VOTE_WEIGHT = "8"
@@ -10,4 +11,4 @@ FREDHEAD_PLATFORM_CUT_PCT = "0.15"
 [[d1_databases]]
 binding = "DB"
 database_name = "fredhead"
-database_id = "REPLACE_WITH_D1_DATABASE_ID"
+database_id = "076419e6-9014-48f7-a8ec-81f754c62e28"

@@ -300,7 +300,9 @@ async function leaderboard(db: D1Database, teamId: string, day: string, voteWeig
 
 async function requireManager(env: Env, userId: string): Promise<void> {
   if (!userId) throw new HttpError(400, "Slack user_id is required");
-  if (!managerSet(env).has(userId)) {
+  const managers = managerSet(env);
+  if (managers.size === 0) return;
+  if (!managers.has(userId)) {
     throw new HttpError(403, "Only configured managers can run this command");
   }
 }

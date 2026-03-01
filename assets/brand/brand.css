@@ -1,10 +1,10 @@
 :root {
-  --fredhead-ink: #0f172a;
-  --fredhead-deep: #0b2a4a;
-  --fredhead-ocean: #0c4a6e;
-  --fredhead-cyan: #22d3ee;
-  --fredhead-lime: #84cc16;
-  --fredhead-amber: #f59e0b;
-  --fredhead-paper: #f8fafc;
-  --fredhead-smoke: #94a3b8;
+  --fredhead-ink: #14213d;
+  --fredhead-navy: #1f3c88;
+  --fredhead-sky: #5bc0eb;
+  --fredhead-sun: #ffd166;
+  --fredhead-peach: #ff8c61;
+  --fredhead-mint: #6ee7b7;
+  --fredhead-paper: #fffaf0;
+  --fredhead-cloud: #dbeafe;
 }

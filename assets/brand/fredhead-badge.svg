@@ -1,29 +1,30 @@
-<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FredHead badge icon">
+<svg width="640" height="640" viewBox="0 0 640 640" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FredHead happy badge">
   <defs>
-    <linearGradient id="ring" x1="90" y1="90" x2="550" y2="550" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0B2A4A"/>
-      <stop offset="1" stop-color="#0C4A6E"/>
+    <linearGradient id="ring" x1="80" y1="80" x2="560" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD166"/>
+      <stop offset="1" stop-color="#FF8C61"/>
     </linearGradient>
-    <linearGradient id="core" x1="188" y1="176" x2="454" y2="472" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#84CC16"/>
+    <linearGradient id="jacket" x1="200" y1="310" x2="445" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1F3C88"/>
+      <stop offset="1" stop-color="#14213D"/>
     </linearGradient>
   </defs>
 
-  <circle cx="320" cy="320" r="276" fill="url(#ring)"/>
-  <circle cx="320" cy="320" r="236" fill="#081727"/>
-  <circle cx="320" cy="320" r="206" fill="#0F172A"/>
-  <circle cx="320" cy="320" r="182" fill="url(#core)" opacity="0.18"/>
+  <circle cx="320" cy="320" r="274" fill="url(#ring)"/>
+  <circle cx="320" cy="320" r="234" fill="#FFF7E8"/>
 
-  <path d="M202 212H246V430H202V212Z" fill="#F8FAFC"/>
-  <path d="M202 212H376V256H202V212Z" fill="#F8FAFC"/>
-  <path d="M202 304H352V348H202V304Z" fill="#F8FAFC"/>
+  <circle cx="320" cy="256" r="122" fill="#FFF0D9"/>
+  <ellipse cx="274" cy="248" rx="13" ry="18" fill="#14213D"/>
+  <ellipse cx="366" cy="248" rx="13" ry="18" fill="#14213D"/>
+  <path d="M274 304C286 326 301 338 320 338C339 338 354 326 366 304" stroke="#14213D" stroke-width="12" stroke-linecap="round"/>
 
-  <path d="M396 212H440V430H396V212Z" fill="#F8FAFC"/>
-  <path d="M280 296H440V340H280V296Z" fill="#F8FAFC"/>
+  <path d="M188 476C206 402 254 356 320 356C386 356 434 402 452 476V526H188V476Z" fill="url(#jacket)"/>
+  <path d="M286 386L320 430L354 386" fill="#FFF7E8"/>
+  <path d="M320 430L298 472H342L320 430Z" fill="#5BC0EB"/>
 
-  <circle cx="442" cy="188" r="26" fill="#F59E0B"/>
+  <circle cx="182" cy="184" r="18" fill="#6EE7B7"/>
+  <circle cx="458" cy="168" r="14" fill="#5BC0EB"/>
+  <circle cx="496" cy="218" r="10" fill="#FFD166"/>
 
-  <text x="320" y="518" text-anchor="middle" fill="#E2E8F0" font-size="40" font-weight="700" font-family="Avenir Next, Montserrat, Segoe UI, sans-serif">FREDHEAD</text>
-  <text x="320" y="552" text-anchor="middle" fill="#94A3B8" font-size="18" font-weight="600" letter-spacing="2.2" font-family="Avenir Next, Montserrat, Segoe UI, sans-serif">PROMPT LEAGUE</text>
+  <text x="320" y="586" text-anchor="middle" fill="#14213D" font-size="42" font-weight="800" font-family="Avenir Next, Nunito, Segoe UI, sans-serif">FREDHEAD</text>
 </svg>

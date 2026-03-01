@@ -1,31 +1,28 @@
-<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FredHead logo lockup">
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FredHead logo lockup cheerful">
   <defs>
-    <linearGradient id="bg" x1="32" y1="28" x2="292" y2="292" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#0B2A4A"/>
-      <stop offset="1" stop-color="#0C4A6E"/>
+    <linearGradient id="bg" x1="24" y1="24" x2="296" y2="296" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFD166"/>
+      <stop offset="1" stop-color="#FF8C61"/>
     </linearGradient>
-    <linearGradient id="accent" x1="82" y1="76" x2="246" y2="248" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#22D3EE"/>
-      <stop offset="1" stop-color="#84CC16"/>
+    <linearGradient id="jacket" x1="70" y1="124" x2="250" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1F3C88"/>
+      <stop offset="1" stop-color="#14213D"/>
     </linearGradient>
   </defs>
 
-  <rect x="24" y="24" width="272" height="272" rx="68" fill="url(#bg)"/>
-  <rect x="56" y="56" width="208" height="208" rx="48" fill="#081727" opacity="0.5"/>
-  <path d="M84 80H236V104H84V80Z" fill="url(#accent)"/>
+  <rect x="24" y="24" width="272" height="272" rx="76" fill="url(#bg)"/>
+  <circle cx="160" cy="130" r="62" fill="#FFF7E8"/>
+  <ellipse cx="136" cy="124" rx="7" ry="10" fill="#14213D"/>
+  <ellipse cx="184" cy="124" rx="7" ry="10" fill="#14213D"/>
+  <path d="M134 152C140 162 149 168 160 168C171 168 180 162 186 152" stroke="#14213D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M88 252C96 220 120 198 160 198C200 198 224 220 232 252V274H88V252Z" fill="url(#jacket)"/>
+  <path d="M140 216L160 240L180 216" fill="#FFF7E8"/>
+  <path d="M160 240L148 264H172L160 240Z" fill="#5BC0EB"/>
 
-  <path d="M92 118H120V236H92V118Z" fill="#F8FAFC"/>
-  <path d="M92 118H184V146H92V118Z" fill="#F8FAFC"/>
-  <path d="M92 168H176V196H92V168Z" fill="#F8FAFC"/>
+  <text x="340" y="156" fill="#14213D" font-size="92" font-weight="800" font-family="Avenir Next, Nunito, Segoe UI, sans-serif">FredHead</text>
+  <text x="342" y="206" fill="#1F3C88" font-size="31" font-weight="700" letter-spacing="1.2" font-family="Avenir Next, Nunito, Segoe UI, sans-serif">HAPPY PROMPT CHALLENGES FOR TEAMS</text>
 
-  <path d="M196 118H224V236H196V118Z" fill="#F8FAFC"/>
-  <path d="M132 162H224V190H132V162Z" fill="#F8FAFC"/>
-
-  <circle cx="236" cy="94" r="12" fill="#F59E0B"/>
-
-  <text x="342" y="152" fill="#0F172A" font-size="92" font-weight="800" font-family="Avenir Next, Montserrat, Segoe UI, sans-serif">FredHead</text>
-  <text x="344" y="202" fill="#1E293B" font-size="30" font-weight="600" letter-spacing="1.2" font-family="Avenir Next, Montserrat, Segoe UI, sans-serif">PROMPT GAME ENGINE FOR SLACK</text>
-
-  <rect x="342" y="224" width="430" height="10" rx="5" fill="#22D3EE"/>
-  <rect x="778" y="224" width="150" height="10" rx="5" fill="#84CC16"/>
+  <rect x="342" y="226" width="356" height="12" rx="6" fill="#5BC0EB"/>
+  <rect x="706" y="226" width="140" height="12" rx="6" fill="#6EE7B7"/>
+  <circle cx="866" cy="232" r="6" fill="#FFD166"/>
 </svg>

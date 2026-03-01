@@ -1,0 +1,24 @@
+<svg width="720" height="720" viewBox="0 0 720 720" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FredHead mascot">
+  <defs>
+    <linearGradient id="halo" x1="140" y1="110" x2="580" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#DBEAFE"/>
+      <stop offset="1" stop-color="#FFF7E8"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="220" y1="340" x2="500" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1F3C88"/>
+      <stop offset="1" stop-color="#14213D"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="72" y="72" width="576" height="576" rx="168" fill="url(#halo)"/>
+  <circle cx="360" cy="290" r="148" fill="#FFF0D9"/>
+  <ellipse cx="304" cy="282" rx="16" ry="22" fill="#14213D"/>
+  <ellipse cx="416" cy="282" rx="16" ry="22" fill="#14213D"/>
+  <path d="M300 350C314 374 334 388 360 388C386 388 406 374 420 350" stroke="#14213D" stroke-width="14" stroke-linecap="round"/>
+  <path d="M222 560C242 468 294 410 360 410C426 410 478 468 498 560V604H222V560Z" fill="url(#coat)"/>
+  <path d="M324 440L360 490L396 440" fill="#FFF7E8"/>
+  <path d="M360 490L336 538H384L360 490Z" fill="#5BC0EB"/>
+  <circle cx="228" cy="214" r="20" fill="#6EE7B7"/>
+  <circle cx="492" cy="200" r="14" fill="#FFD166"/>
+  <circle cx="530" cy="256" r="11" fill="#FF8C61"/>
+</svg>

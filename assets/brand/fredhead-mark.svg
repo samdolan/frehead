@@ -1,10 +1,10 @@
-<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FredHead happy logo mark">
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FredHead old chef mascot mark with gingerbread cookie">
   <defs>
     <linearGradient id="bg" x1="64" y1="64" x2="448" y2="448" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#FFD166"/>
       <stop offset="1" stop-color="#FF8C61"/>
     </linearGradient>
-    <linearGradient id="jacket" x1="140" y1="200" x2="372" y2="408" gradientUnits="userSpaceOnUse">
+    <linearGradient id="coat" x1="152" y1="288" x2="360" y2="420" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#1F3C88"/>
       <stop offset="1" stop-color="#14213D"/>
     </linearGradient>
@@ -12,15 +12,26 @@
 
   <rect x="56" y="56" width="400" height="400" rx="104" fill="url(#bg)"/>
 
-  <circle cx="256" cy="228" r="104" fill="#FFF7E8"/>
-  <ellipse cx="216" cy="216" rx="12" ry="16" fill="#14213D"/>
-  <ellipse cx="296" cy="216" rx="12" ry="16" fill="#14213D"/>
-  <path d="M208 268C219 286 236 296 256 296C276 296 293 286 304 268" stroke="#14213D" stroke-width="10" stroke-linecap="round"/>
+  <path d="M194 166C194 134 218 112 252 112H260C294 112 318 134 318 166V176H194V166Z" fill="#FFFFFF"/>
+  <rect x="188" y="168" width="136" height="30" rx="14" fill="#FFFFFF"/>
 
-  <path d="M152 376C164 324 202 292 256 292C310 292 348 324 360 376V408H152V376Z" fill="url(#jacket)"/>
-  <path d="M228 316L256 350L284 316" fill="#FFF7E8"/>
-  <path d="M256 350L238 384H274L256 350Z" fill="#5BC0EB"/>
+  <circle cx="248" cy="238" r="96" fill="#FFE7C2"/>
+  <path d="M188 226C196 188 220 166 252 166C284 166 308 188 316 226" stroke="#8B5E34" stroke-width="12" stroke-linecap="round"/>
+  <ellipse cx="216" cy="238" rx="11" ry="14" fill="#14213D"/>
+  <ellipse cx="280" cy="238" rx="11" ry="14" fill="#14213D"/>
+  <path d="M226 282C234 296 244 302 256 302C268 302 278 296 286 282" stroke="#14213D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M220 270C232 286 246 294 256 294C266 294 280 286 292 270" fill="none" stroke="#8B5E34" stroke-width="10" stroke-linecap="round"/>
 
-  <circle cx="164" cy="164" r="18" fill="#6EE7B7"/>
-  <circle cx="352" cy="142" r="12" fill="#5BC0EB"/>
+  <path d="M152 402C162 346 196 312 248 312C300 312 334 346 344 402V416H152V402Z" fill="url(#coat)"/>
+  <path d="M228 334L248 362L268 334" fill="#FFF7E8"/>
+  <path d="M248 362L236 390H260L248 362Z" fill="#5BC0EB"/>
+
+  <g transform="translate(334 308)">
+    <circle cx="42" cy="42" r="34" fill="#C47F3C"/>
+    <circle cx="42" cy="42" r="28" fill="#D89A54"/>
+    <circle cx="32" cy="34" r="3.5" fill="#8F5A2E"/>
+    <circle cx="50" cy="34" r="3.5" fill="#8F5A2E"/>
+    <circle cx="36" cy="48" r="3.5" fill="#8F5A2E"/>
+    <circle cx="54" cy="48" r="3.5" fill="#8F5A2E"/>
+  </g>
 </svg>

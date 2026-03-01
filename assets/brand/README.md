@@ -4,12 +4,13 @@ Style direction:
 
 - Friendly assistant personality.
 - Bright, optimistic colors.
+- Warm founder vibe: old master craftsman with a chef hat and gingerbread cookie.
 - Professional enough for team tooling while still playful.
 
 Files:
 
-- `fredhead-mark.svg`: square app mark for favicon, avatar, and Slack app icon base.
-- `fredhead-lockup.svg`: horizontal logo for landing pages and docs.
+- `fredhead-mark.svg`: square logo mark (old chef character + gingerbread cookie).
+- `fredhead-lockup.svg`: horizontal logo with chef-style founder character.
 - `fredhead-badge.svg`: circular badge for social posts and challenge cards.
 - `fredhead-mascot.svg`: full mascot illustration for hero sections and onboarding.
 - `fredsa-founder.svg`: founder tribute mascot (friendly lumber-yard energy + ginger snap nod).

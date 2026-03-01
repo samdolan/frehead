@@ -1,28 +1,42 @@
-<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FredHead logo lockup cheerful">
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="FredHead lockup old chef mascot holding gingerbread">
   <defs>
     <linearGradient id="bg" x1="24" y1="24" x2="296" y2="296" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#FFD166"/>
       <stop offset="1" stop-color="#FF8C61"/>
     </linearGradient>
-    <linearGradient id="jacket" x1="70" y1="124" x2="250" y2="260" gradientUnits="userSpaceOnUse">
+    <linearGradient id="coat" x1="82" y1="194" x2="230" y2="282" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#1F3C88"/>
       <stop offset="1" stop-color="#14213D"/>
     </linearGradient>
   </defs>
 
   <rect x="24" y="24" width="272" height="272" rx="76" fill="url(#bg)"/>
-  <circle cx="160" cy="130" r="62" fill="#FFF7E8"/>
-  <ellipse cx="136" cy="124" rx="7" ry="10" fill="#14213D"/>
-  <ellipse cx="184" cy="124" rx="7" ry="10" fill="#14213D"/>
-  <path d="M134 152C140 162 149 168 160 168C171 168 180 162 186 152" stroke="#14213D" stroke-width="6" stroke-linecap="round"/>
-  <path d="M88 252C96 220 120 198 160 198C200 198 224 220 232 252V274H88V252Z" fill="url(#jacket)"/>
-  <path d="M140 216L160 240L180 216" fill="#FFF7E8"/>
-  <path d="M160 240L148 264H172L160 240Z" fill="#5BC0EB"/>
+
+  <path d="M120 100C120 82 136 68 158 68H162C184 68 200 82 200 100V106H120V100Z" fill="#FFFFFF"/>
+  <rect x="114" y="104" width="92" height="20" rx="10" fill="#FFFFFF"/>
+
+  <circle cx="158" cy="168" r="58" fill="#FFE7C2"/>
+  <path d="M120 160C125 134 140 120 158 120C176 120 191 134 196 160" stroke="#8B5E34" stroke-width="8" stroke-linecap="round"/>
+  <ellipse cx="140" cy="168" rx="6.5" ry="8.5" fill="#14213D"/>
+  <ellipse cx="176" cy="168" rx="6.5" ry="8.5" fill="#14213D"/>
+  <path d="M144 192C148 198 153 202 158 202C163 202 168 198 172 192" stroke="#14213D" stroke-width="5" stroke-linecap="round"/>
+  <path d="M142 184C148 192 154 196 158 196C162 196 168 192 174 184" fill="none" stroke="#8B5E34" stroke-width="6" stroke-linecap="round"/>
+
+  <path d="M88 274C94 238 116 218 158 218C200 218 222 238 228 274V284H88V274Z" fill="url(#coat)"/>
+
+  <g transform="translate(208 212)">
+    <circle cx="24" cy="24" r="20" fill="#C47F3C"/>
+    <circle cx="24" cy="24" r="16" fill="#D89A54"/>
+    <circle cx="18" cy="18" r="2.1" fill="#8F5A2E"/>
+    <circle cx="29" cy="18" r="2.1" fill="#8F5A2E"/>
+    <circle cx="20" cy="27" r="2.1" fill="#8F5A2E"/>
+    <circle cx="31" cy="27" r="2.1" fill="#8F5A2E"/>
+  </g>
 
   <text x="340" y="156" fill="#14213D" font-size="92" font-weight="800" font-family="Avenir Next, Nunito, Segoe UI, sans-serif">FredHead</text>
-  <text x="342" y="206" fill="#1F3C88" font-size="31" font-weight="700" letter-spacing="1.2" font-family="Avenir Next, Nunito, Segoe UI, sans-serif">HAPPY PROMPT CHALLENGES FOR TEAMS</text>
+  <text x="342" y="206" fill="#1F3C88" font-size="31" font-weight="700" letter-spacing="1.1" font-family="Avenir Next, Nunito, Segoe UI, sans-serif">FRIENDLY PROMPT CHALLENGES, BAKED FRESH DAILY</text>
 
-  <rect x="342" y="226" width="356" height="12" rx="6" fill="#5BC0EB"/>
-  <rect x="706" y="226" width="140" height="12" rx="6" fill="#6EE7B7"/>
+  <rect x="342" y="226" width="360" height="12" rx="6" fill="#5BC0EB"/>
+  <rect x="710" y="226" width="138" height="12" rx="6" fill="#6EE7B7"/>
   <circle cx="866" cy="232" r="6" fill="#FFD166"/>
 </svg>
